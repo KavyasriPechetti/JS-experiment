@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  
+  <head>
+      <title>Booleans</title>
+    
+  </head>
+  <body>
+    <script>
+      
+      true
+      false
+
+      console.log(typeof true);  // this will give you boolean
+      console.log(typeof 'true');  // this will give you string
+
+      console.log(2>6); //this will give you false in the console
+
+      console.log(5 == '5.00');  //this will give you true bcoz == converts both the values to same type
+      console.log(5 === '5.00');  //this will give you false
+
+      console.log(3 > 5 - 5); //true bcoz order of comparison operators is least compared to numerical operators
+
+      if(true) {
+        console.log('this is if block');
+      } else {
+        console.log('this is else block');
+      }
+
+      //example code to check if someone is old enough to drive
+
+      if(24 >= 18) {
+      // if(12 >= 18) {
+        console.log('you can drive');
+      } else {
+        console.log('you cannot drive');
+      }
+
+      //you can have more than one condition in if-statements
+      const age = 15;
+      if(age >= 18) {
+        console.log('you can drive');
+      } else if(age >= 14) {
+        console.log('you are almost eligible to drive');
+      } else {
+        console.log('you cannot drive');
+      }
+
+
+    </script>
+  </body>
+</html>
